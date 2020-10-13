@@ -4,4 +4,4 @@
 
 [[Git für Einsteiger]] _(wurde von Andi zu Testzwecken verfasst)_
 
-### Wo können wir Dokumente oder Bilder anlegen, sodass die verlinkt werden können?
+### Wo können wir Dokumente oder Bilder ablegen, sodass die verlinkt werden können?
