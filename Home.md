@@ -2,4 +2,4 @@
 
 **Viel Spass beim fröhlichen wikieren :)**
 
-[[Git für Einsteiger]]
+[[Git für Einsteiger]] _(wurde von Andi zu Testzwecken verfasst)_
