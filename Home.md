@@ -3,3 +3,5 @@
 **Viel Spass beim fröhlichen wikieren :)**
 
 [[Git für Einsteiger]] _(wurde von Andi zu Testzwecken verfasst)_
+
+## Wo können wir Dokumente oder Bilder anlegen, sodass die verlinkt werden können?
