@@ -6,7 +6,7 @@ Git kann dann auch mit einem Server verbunden werden. Wenn man das gemacht hat, 
 
 Wenn man **clone** auf ein Server Repository macht, wird eine Kopie des Repositories zusammen mit dem entsprechenden .git-Verzeichnis in einem lokalen Verzeichnis gespeichert. Dort beginnt dann Git wieder wie oben beschrieben.
 
-Im Grund ist die lokale Verwaltung und Änderungsverfolgung alles, was Git hauptsächlich leistet. Auch auf einen Server. Durch die Verbindung mit anderen Gits können die Änderungen untereinander durch Pull und Push abgeglichen werden.
+Im Grund ist die lokale Verwaltung und Änderungsverfolgung alles, was Git hauptsächlich leistet. Auch auf einen Server. Durch die Verbindung mit anderen Gits können die Änderungen untereinander durch **pull** und **push** abgeglichen werden.
 
 Das ist eigentlich alles, was man wissen muss.
 
