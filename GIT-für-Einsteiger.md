@@ -11,3 +11,5 @@ Im Grund ist die lokale Verwaltung und Änderungsverfolgung alles, was Git haupt
 Das ist eigentlich alles, was man wissen muss.
 
 _Und wenn das alles falsch ist, dann seht das einfach nur als einen Test des Editors vom Wiki an ^^_
+
+[[Home]]
