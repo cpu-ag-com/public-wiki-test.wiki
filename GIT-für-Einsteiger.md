@@ -16,8 +16,6 @@ _Und wenn das alles falsch ist, dann seht das einfach nur als einen Test des Edi
 
 ## Ein kompletter Ablauf mit CLI
 
-*Ich hoffe, Andi ist mir nicht böse, wenn ich mich hier einfach mal einklinke, um einen kompletten Ablauf auf Commandozeilen-Ebene zu skizzieren*
-
 Hier gehe ich davon aus, dass Ihr mit einer bereits auf GitHub bestehenden Repository arbeitet und nicht eine neue lokal und dann remote anlegen wollt. Wenn Letzteres Euer Ziel ist, könnt Ihr mich fragen, das mache ich auf meinem Server dauern :-)
 
 Da ich immer mit *git-bash* arbeite (einer bash-Emulation mit installiertem Git für Windows; gibt es in installierbarer oder portierbarer Version), gebe ich hier die Kommandos entsprechend formatiert an. Wer mit *cmd* oder mit *Power Shell* arbeitet, kann das hier gerne ergänzen.
