@@ -2,7 +2,7 @@
 
 ## tl;dr
 - im Code Strings mit _$localize_ markieren
-- im HTML Tags, deren Inhalt übersetzt werden soll mit dem Attribut _i18n_ versehen
+- im HTML Tags, deren Inhalt übersetzt werden soll, mit dem Attribut _i18n_ versehen
 - mit _$localize_ markierte Strings müssen mit Apostrophen umgeben werden (also ` statt ' oder ")
 - Attribute in HTML Tags, die übersetzt werden sollen müssen als zusätzliches Attribut _i18n-attribute_ markiert werden
 
