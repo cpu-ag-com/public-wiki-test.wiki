@@ -1,4 +1,13 @@
 # Lokalisierung von Texten in Angular
+
+## tl;dr
+- im Code Strings mit _$localize_ markieren
+- im HTML Tags, deren Inhalt übersetzt werden soll mit dem Attribut _i18n_ versehen
+- mit _$localize_ markierte Strings müssen mit Apostrophen umgeben werden (also ` statt ' oder ")
+- Attribute in HTML Tags, die übersetzt werden sollen müssen als zusätzliches Attribut _i18n-attribute_ markiert werden
+
+Näheres dazu gibt unter [[#Vorgehen bei der Programmierung]] zu lesen.
+
 ### Konfiguration
 
 Für die Übersetzung von Texten in Angular werden zwei Bibliotheken benötigt. Diese werden so installiert:
@@ -10,3 +19,14 @@ Für die Übersetzung von Texten in Angular werden zwei Bibliotheken benötigt. 
 @angular/localize ermöglicht generell die Lokalisierbarkeit in Angular. Die Bibliothek stellt Funktionen zur Verfügung, die Code- und HTML-Dateien nach markierten Texten durchsucht, diese extrahiert und als übersetzbare Dateien zur Verfügung stellt.
 
 @locl/core stellt Funktionen zur Verfügung, um die Lokalisierung zur Laufzeit zu laden. Die genaue Vorgehensweise dafür wird erst noch ermittelt. Zur Zeit werden die Lokalisierungen beim Start der Anwendung geladen. Später wird das vermutlich für die einzelnen Module dynamisch gemacht.
+
+### Erstellung der Lokalisierung
+
+Die Lokalisierung wird über die package.json 
+
+ng xi18n --outFile=src\\locale\\ex.html.xlf --i18nLocale=de-DE
+tsc -p tsconfig.app.json
+node_modules\\.bin\\localize-extract -l de-DE -s 'out-tsc/**/*.js' -f xlf -o src\\locale\\ex.code.xlf
+xlf-merge src/locale/ex.html.xlf src/locale/ex.code.xlf -o src/locale/messages.de.xlf && rem del src\\locale\\ex.*.xlf
+
+### Vorgehen bei der Programmierung
