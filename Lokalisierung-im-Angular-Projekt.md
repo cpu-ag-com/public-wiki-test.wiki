@@ -6,7 +6,7 @@
 - mit _$localize_ markierte Strings müssen mit Apostrophen umgeben werden (also ` statt ' oder ")
 - Attribute in HTML Tags, die übersetzt werden sollen müssen als zusätzliches Attribut _i18n-attribute_ markiert werden
 
-Näheres dazu gibt unter [[#Vorgehen bei der Programmierung]] zu lesen.
+Näheres dazu gibt unter [[Lokalisierung im Angular Projekt#Vorgehen bei der Programmierung|Vorgehen bei der Programmierung]] zu lesen.
 
 ### Konfiguration
 
@@ -30,3 +30,6 @@ node_modules\\.bin\\localize-extract -l de-DE -s 'out-tsc/**/*.js' -f xlf -o src
 xlf-merge src/locale/ex.html.xlf src/locale/ex.code.xlf -o src/locale/messages.de.xlf && rem del src\\locale\\ex.*.xlf
 
 ### Vorgehen bei der Programmierung
+{{Anker|Vorgehen bei der Programmierung}}
+...
+
