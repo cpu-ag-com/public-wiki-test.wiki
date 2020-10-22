@@ -7,7 +7,7 @@
 
 Näheres dazu gibt unter weiter unten bei "Vorgehen bei der Programmierung" zu lesen 
 
-_(Anm. des Editors: ich habe absolut keine Ahnung, wie Links auf die eigene Seite funktionieren. Alles, was ich im Internet gefunden habe, funktioniert hier nicht. Wenn das jemand weiss, bitte hier einfügen.)_
+_(Anm. des Editors: ich habe absolut keine Ahnung, wie Links auf die eigene Seite funktionieren. Alles, was ich im Internet gefunden habe, funktioniert hier nicht. Wenn das jemand weiss, bitte hier einen Link zu dem Abschnitt "Vorgehen bei der Programmierung" einfügen.)_
 
 ### Konfiguration
 
