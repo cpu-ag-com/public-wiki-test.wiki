@@ -64,6 +64,8 @@ Texte in HTML müssen auch speziell markiert werden. Dies geschieht bei Inhalten
 
 Das Beispiel legt fest, dass Kunde übersetzt werden soll. Auch hier ist es unbedingt erforderlich, dass eine Id vergeben wird, die in der Datei eindeutig ist. Das erfolgt wieder über Angabe von zwei Atkins gefolgt von der Id.
 
+Dabei ist zu beachten, dass innerhalb des Tags keine Unter-Tags vorhanden sein dürfen. Wenn dort Text und Tags vorhanden sind, muss der Text in ein Tag _<ng-container i18n="@@...">...</ng-container>_ eingeschlossen werden.
+
 Wenn in einem Tag Attribute vorkommen, die übersetzt werden müssen, werden diese ebenfalls mit einem Attribut und einer zugehörigen Id versehen.
 
 `<input label="Name des Kunden" i18n-label="@@customername">`
