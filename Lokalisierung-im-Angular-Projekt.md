@@ -17,13 +17,13 @@ Für die Übersetzung von Texten in Angular werden zwei Bibliotheken benötigt. 
 
 `npm install @locl/core`
 
-@angular/localize ermöglicht generell die Lokalisierbarkeit in Angular. Die Bibliothek stellt Funktionen zur Verfügung, die Code- und HTML-Dateien nach markierten Texten durchsucht, diese extrahiert und als übersetzbare Dateien zur Verfügung stellt.
+@angular/localize ermöglicht generell die Lokalisierbarkeit in Angular. Die Bibliothek stellt Funktionen zur Verfügung, die Code- und HTML-Dateien nach markierten Texten durchsuchen, diese extrahieren und als übersetzbare Dateien zur Verfügung stellen.
 
-@locl/core stellt Funktionen zur Verfügung, um die Lokalisierung zur Laufzeit zu laden. Die genaue Vorgehensweise dafür wird erst noch ermittelt. Zur Zeit werden die Lokalisierungen beim Start der Anwendung geladen. Später wird das vermutlich für die einzelnen Module dynamisch gemacht.
+@locl/core stellt Funktionen zur Verfügung, um die Lokalisierung zur Laufzeit zu laden. Die genaue Vorgehensweise dafür bei lazy loading wird erst noch ermittelt. Zur Zeit werden die Lokalisierungen beim Start der Anwendung geladen. Später wird das vermutlich für die einzelnen Module dynamisch gemacht.
 
 ### Erstellung der Lokalisierung
 
-Die Lokalisierung wird über die package.json ausgeführt. Im dortigen script "localize" werden folgende Schritte durchgeführt:
+Die Lokalisierung wird über die _package.json_ ausgeführt. Im dortigen script "localize" werden folgende Schritte durchgeführt:
 
 - Extraktion der markierten Texte aus den HTML-Templates
 - Kompilierung der Anwendung
@@ -36,7 +36,7 @@ Die Datei src/locale/messages.de.xlf kann dann von Übersetzern bearbeitet werde
 
 #### Texte im Code
 
-Texte im Code, die übersetzt werden sollen sind mit Apostrophen zu umgeben und davor ist _$localize_ anzugeben.
+Texte im Code, die übersetzt werden sollen, sind mit Apostrophen zu umgeben und davor ist _$localize_ anzugeben.
 
 Beispiel: "Kunde" soll übersetzt werden. Bisheriger Code:
 
@@ -56,11 +56,11 @@ Texte in HTML müssen auch speziell markiert werden. Dies geschieht bei Inhalten
 
 `<div i18n>Kunde</div>`
 
-Das Beispiel legt fest, dass Kunde übersetzt werden soll. Auch hier ist es unbedingt erforderlich, dass eine Id vergeben wird, die in der Datei eindeutig ist. Das erfolgt wieder über Angabe von zwei Atkins gefolgt von der Id.
+Das Beispiel legt fest, dass Kunde übersetzt werden soll.
 
 Dabei ist zu beachten, dass innerhalb des Tags keine Unter-Tags vorhanden sein dürfen. Wenn dort Text und Tags vorhanden sind, muss der Text in ein Tag _\<ng-container i18n\>...\</ng-container\>_ eingeschlossen werden.
 
-Wenn in einem Tag Attribute vorkommen, die übersetzt werden müssen, werden diese ebenfalls mit einem Attribut.
+Wenn in einem Tag Attribute vorkommen, die übersetzt werden müssen, werden diese ebenfalls mit einem Attribut für dieses Attribut versehen.
 
 `<input label="Name des Kunden" i18n-label>`
 
@@ -70,11 +70,11 @@ Im Beispiel wird das Attribut _label_ durch _i18n-label_ als Attribut festgelegt
 
 Bei den meisten Texten ist die Definition einer Id nicht erforderlich. Die Extraktoren erstellen eine Id aus dem zu übersetzenden Text, was dann dazu führt, dass gleiche Texte an verschiedenen Programmstellen immer gleich übersetzt werden. Eine Id ist aber dann erforderlich, wenn zwei Texte, die gleich aussehen eine unterschiedliche Bedeutung haben. Zum Beispiel ist im Deutschen umfahren (bypass) genau das Gegenteil von umfahren (run over). 
 
-Die Definition der Id im Sourcecode erfolgt zwischen zwei Doppelpunkten vor dem eigentlichen Text. Nach dem ersten Doppelpunkt kommen zwei Atkins, danach die Id. Für die Id "customer" sieht das dann so aus:
+Die Definition der Id im Sourcecode erfolgt zwischen zwei Doppelpunkten vor dem eigentlichen Text. Nach dem ersten Doppelpunkt kommen zwei Atkins, danach die Id und danach wieder ein Doppelpunkt. Für die Id "customer" sieht das dann so aus:
 
 let title = $localize \`:@@customer:Kunde\`;
 
-In HTML wird die Id einfach als Inhalt des Attributs angegeben. Auch hier werden zwei Atkins vorne angegeben.
+In HTML wird die Id einfach als Inhalt des Attributs angegeben. Auch hier werden zwei Atkins vorne angegeben. Die Doppelpunkte entfallen
 
 `<div title="Unser Kunde" i18n="@@customer" i18n-title="@@customertitle">Kunde</div>`
 
