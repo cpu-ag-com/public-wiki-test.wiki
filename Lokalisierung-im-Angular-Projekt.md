@@ -3,8 +3,7 @@
 ## tl;dr
 - im Code Strings mit _$localize_ markieren
 - im HTML Tags, deren Inhalt übersetzt werden soll, mit dem Attribut _i18n_ versehen
-- mit _$localize_ markierte Strings müssen mit Apostrophen umgeben werden (also ` statt ' oder ")
-- Attribute in HTML Tags, die übersetzt werden sollen müssen als zusätzliches Attribut _i18n-attribute_ markiert werden
+- Attribute in HTML Tags, die übersetzt werden sollen, müssen mit zusätzlichem Attribut _i18n-attribute_ markiert werden
 
 Näheres dazu gibt unter weiter unten bei "Vorgehen bei der Programmierung" zu lesen 
 
@@ -33,6 +32,8 @@ xlf-merge src/locale/ex.html.xlf src/locale/ex.code.xlf -o src/locale/messages.d
 
 ### Vorgehen bei der Programmierung
 
+#### Texte im Code
+
 Texte im Code, die übersetzt werden sollen sind mit Apostrophen zu umgeben und davor ist _$localize_ anzugeben.
 
 Beispiel: "Kunde" soll übersetzt werden. Bisheriger Code:
@@ -49,9 +50,22 @@ Die Apostrophe sind dabei wichtig, da _$localize_ eine tag-Function ist, die das
 
 Vor den eigentlichen Text muss eine Id geschrieben werden (im Beispiel ist die Id _customer_), die innerhalb der Datei eindeutig sein muss. Am Ende muss sie anwendungsweit eindeutig sein, was aber dann durch ein Tool sichergestellt wird.
 
-#### Id Definition
+##### Id Definition
 
-Die Definition der Id erfolgt zwischen zwei Doppelpunkten. Nach dem ersten Doppelpunkt kommen zwei Klammeraffen, danach die Id. Für die Id "Test" sieht das dann so aus:
+Die Definition der Id erfolgt zwischen zwei Doppelpunkten. Nach dem ersten Doppelpunkt kommen zwei Atkins, danach die Id. Für die Id "Test" sieht das dann so aus:
 
 `:@@Test:`
 
+#### Texte in HTML
+
+Texte in HTML müssen auch speziell markiert werden. Dies geschieht bei Inhalten von Tags über das Hinzufügen des Attributs _i18n_ zu dem entsprechenden Tag. 
+
+`<div i18n="@@customer">Kunde</div>`
+
+Das Beispiel legt fest, dass Kunde übersetzt werden soll. Auch hier ist es unbedingt erforderlich, dass eine Id vergeben wird, die in der Datei eindeutig ist. Das erfolgt wieder über Angabe von zwei Atkins gefolgt von der Id.
+
+Wenn in einem Tag Attribute vorkommen, die übersetzt werden müssen, werden diese ebenfalls mit einem Attribut und einer zugehörigen Id versehen.
+
+`<input label="Name des Kunden" i18n-label="@@customername">`
+
+Im Beispiel wird das Attribut _label_ durch _i18n-label_ als Attribut festgelegt, das übersetzt werden muss und mit der Id _customername_ versehen.
