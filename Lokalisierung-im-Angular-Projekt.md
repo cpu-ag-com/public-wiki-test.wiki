@@ -30,7 +30,7 @@ Die Lokalisierung wird über die package.json ausgeführt. Im dortigen script "l
 - Extraktion der markierten Texte aus den JS-Dateien des Kompilats
 - Zusammenführung der beiden Extraktionsdateien in die Datei src/locale/messages.de.xlf
 
-... tbc
+Die Datei src/locale/messages.de.xlf kann dann von Übersetzern bearbeitet werden. Hier ist die Webseite [https://crowdin.com](https://crowdin.com) empfehlenswert. Dort meldet man sich an, lädt die Datei im Projekt hoch und kann dann mit einer Webanwendung die Übersetzung selbst vornehmen oder ebenfalls angemeldeten Benutzern die Möglichkeit geben, die Übersetzung durchzuführen. Dort sind auch professionelle Übersetzer zu Gange. Ein Account dort ist für OpenSource Projekte kostenlos, für Firmen kostet er nach einer Testphase etwas.
 
 ### Vorgehen bei der Programmierung
 
