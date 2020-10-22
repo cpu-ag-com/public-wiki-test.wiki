@@ -11,7 +11,7 @@ _(Anm. des Editors: ich habe absolut keine Ahnung, wie Links auf die eigene Seit
 
 ### Konfiguration
 
-Für die Übersetzung von Texten in Angular werden zwei Bibliotheken benötigt. Diese werden so installiert:
+Für die Übersetzung von Texten in Angular werden zwei Bibliotheken benötigt. Sie sind schon in der _package.json_ vorhanden, so dass sie über _npm install_ geladen werden können. Ohne das werden sie so installiert:
 
 `ng add @angular/localize`
 
