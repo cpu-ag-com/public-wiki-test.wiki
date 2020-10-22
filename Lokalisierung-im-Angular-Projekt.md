@@ -23,12 +23,14 @@ Für die Übersetzung von Texten in Angular werden zwei Bibliotheken benötigt. 
 
 ### Erstellung der Lokalisierung
 
-Die Lokalisierung wird über die package.json 
+Die Lokalisierung wird über die package.json ausgeführt. Im dortigen script "localize" werden folgende Schritte durchgeführt:
 
-ng xi18n --outFile=src\\locale\\ex.html.xlf --i18nLocale=de-DE
-tsc -p tsconfig.app.json
-node_modules\\.bin\\localize-extract -l de-DE -s 'out-tsc/**/*.js' -f xlf -o src\\locale\\ex.code.xlf
-xlf-merge src/locale/ex.html.xlf src/locale/ex.code.xlf -o src/locale/messages.de.xlf && rem del src\\locale\\ex.*.xlf
+- Extraktion der markierten Texte aus den HTML-Templates
+- Kompilierung der Anwendung
+- Extraktion der markierten Texte aus den JS-Dateien des Kompilats
+- Zusammenführung der beiden Extraktionsdateien in die Datei src/locale/messages.de.xlf
+
+... tbc
 
 ### Vorgehen bei der Programmierung
 
@@ -42,32 +44,34 @@ Beispiel: "Kunde" soll übersetzt werden. Bisheriger Code:
 
 Lokalisierbarer Text:
 
-let title = $localize \`:@@customer:Kunde\`;
+let title = $localize \`Kunde\`;
 
 _(Anm. des Editors: Der Code kann nicht als Code formatiert werden, weil ich es nicht geschafft habe, des Apostroph innerhalb eines Codeabschnitts darzustellen. Die Formatierungmöglichkeiten dieses Wikis scheinen sehr rudimentär zu sein.)_
 
 Die Apostrophe sind dabei wichtig, da _$localize_ eine tag-Function ist, die das, was dahinter kommt als Parameter übernimmt.
 
-Vor den eigentlichen Text muss eine Id geschrieben werden (im Beispiel ist die Id _customer_), die innerhalb der Datei eindeutig sein muss. Am Ende muss sie anwendungsweit eindeutig sein, was aber dann durch ein Tool sichergestellt wird.
-
-##### Id Definition
-
-Die Definition der Id erfolgt zwischen zwei Doppelpunkten. Nach dem ersten Doppelpunkt kommen zwei Atkins, danach die Id. Für die Id "Test" sieht das dann so aus:
-
-`:@@Test:`
-
 #### Texte in HTML
 
 Texte in HTML müssen auch speziell markiert werden. Dies geschieht bei Inhalten von Tags über das Hinzufügen des Attributs _i18n_ zu dem entsprechenden Tag. 
 
-`<div i18n="@@customer">Kunde</div>`
+`<div i18n>Kunde</div>`
 
 Das Beispiel legt fest, dass Kunde übersetzt werden soll. Auch hier ist es unbedingt erforderlich, dass eine Id vergeben wird, die in der Datei eindeutig ist. Das erfolgt wieder über Angabe von zwei Atkins gefolgt von der Id.
 
-Dabei ist zu beachten, dass innerhalb des Tags keine Unter-Tags vorhanden sein dürfen. Wenn dort Text und Tags vorhanden sind, muss der Text in ein Tag _\<ng-container i18n="@@..."\>...\</ng-container\>_ eingeschlossen werden.
+Dabei ist zu beachten, dass innerhalb des Tags keine Unter-Tags vorhanden sein dürfen. Wenn dort Text und Tags vorhanden sind, muss der Text in ein Tag _\<ng-container i18n\>...\</ng-container\>_ eingeschlossen werden.
 
-Wenn in einem Tag Attribute vorkommen, die übersetzt werden müssen, werden diese ebenfalls mit einem Attribut und einer zugehörigen Id versehen.
+Wenn in einem Tag Attribute vorkommen, die übersetzt werden müssen, werden diese ebenfalls mit einem Attribut.
 
-`<input label="Name des Kunden" i18n-label="@@customername">`
+`<input label="Name des Kunden" i18n-label>`
 
-Im Beispiel wird das Attribut _label_ durch _i18n-label_ als Attribut festgelegt, das übersetzt werden muss und mit der Id _customername_ versehen.
+Im Beispiel wird das Attribut _label_ durch _i18n-label_ als Attribut festgelegt, das übersetzt werden muss.
+
+##### Id Definition
+
+Bei den meisten Texten ist die Definition einer Id nicht erforderlich. Die Extraktoren erstellen eine Id aus dem zu übersetzenden Text, was dann dazu führt, dass gleiche Texte an verschiedenen Programmstellen immer gleich übersetzt werden. Eine Id ist aber dann erforderlich, wenn zwei Texte, die gleich aussehen eine unterschiedliche Bedeutung haben. Zum Beispiel ist im Deutschen umfahren (bypass) genau das Gegenteil von umfahren (run over). 
+
+Die Definition der Id erfolgt zwischen zwei Doppelpunkten. Nach dem ersten Doppelpunkt kommen zwei Atkins, danach die Id. Für die Id "customer" sieht das dann so aus:
+
+let title = $localize \`:@@customer:Kunde\`;
+
+`<div i18n="@@customer">Kunde</div>`
