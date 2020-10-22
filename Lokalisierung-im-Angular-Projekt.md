@@ -48,3 +48,10 @@ _(Anm. des Editors: Der Code kann nicht als Code formatiert werden, weil ich es 
 Die Apostrophe sind dabei wichtig, da _$localize_ eine tag-Function ist, die das, was dahinter kommt als Parameter übernimmt.
 
 Vor den eigentlichen Text muss eine Id geschrieben werden, die innerhalb der Datei eindeutig sein muss. Am Ende muss sie anwendungsweit eindeutig sein, was aber dann durch ein Tool sichergestellt wird.
+
+#### Id Definition
+
+Die Definition der Id erfolgt zwischen zwei Doppelpunkten. Nach dem ersten Doppelpunkt kommen zwei Klammeraffen, danach die Id. Für die Id "Test" sieht das dann so aus:
+
+`:@@Test:`
+
