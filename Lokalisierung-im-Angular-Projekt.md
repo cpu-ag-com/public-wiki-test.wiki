@@ -41,4 +41,4 @@ Lokalisierbarer Text:
 
 let title = $localize \`Kunde\`;
 
-Die Apostrophe sind dabei wichtig. Ohne diese funktioniert es nicht.
+Die Apostrophe sind dabei wichtig, da _$localize_ eine tag-Function ist, die das, was dahinter kommt als Parameter übernimmt.
