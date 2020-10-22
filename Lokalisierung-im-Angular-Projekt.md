@@ -70,8 +70,11 @@ Im Beispiel wird das Attribut _label_ durch _i18n-label_ als Attribut festgelegt
 
 Bei den meisten Texten ist die Definition einer Id nicht erforderlich. Die Extraktoren erstellen eine Id aus dem zu übersetzenden Text, was dann dazu führt, dass gleiche Texte an verschiedenen Programmstellen immer gleich übersetzt werden. Eine Id ist aber dann erforderlich, wenn zwei Texte, die gleich aussehen eine unterschiedliche Bedeutung haben. Zum Beispiel ist im Deutschen umfahren (bypass) genau das Gegenteil von umfahren (run over). 
 
-Die Definition der Id erfolgt zwischen zwei Doppelpunkten. Nach dem ersten Doppelpunkt kommen zwei Atkins, danach die Id. Für die Id "customer" sieht das dann so aus:
+Die Definition der Id im Sourcecode erfolgt zwischen zwei Doppelpunkten vor dem eigentlichen Text. Nach dem ersten Doppelpunkt kommen zwei Atkins, danach die Id. Für die Id "customer" sieht das dann so aus:
 
 let title = $localize \`:@@customer:Kunde\`;
 
-`<div i18n="@@customer">Kunde</div>`
+In HTML wird die Id einfach als Inhalt des Attributs angegeben. Auch hier werden zwei Atkins vorne angegeben.
+
+`<div title="Unser Kunde" i18n="@@customer" i18n-title="@@customertitle">Kunde</div>`
+
