@@ -39,7 +39,9 @@ Beispiel: "Kunde" soll übersetzt werden. Bisheriger Code:
 
 Lokalisierbarer Text:
 
-`let title = $localize \`:@@customer:Kunde\`;`
+let title = $localize \`:@@customer:Kunde\`;
+
+_(Anm. des Editors: Der Code kann nicht als Code formatiert werden, weil ich es nicht geschafft habe, des Apostroph innerhalb eines Codeabschnitts darzustellen)_
 
 Die Apostrophe sind dabei wichtig, da _$localize_ eine tag-Function ist, die das, was dahinter kommt als Parameter übernimmt.
 
