@@ -6,7 +6,7 @@
 - mit _$localize_ markierte Strings müssen mit Apostrophen umgeben werden (also ` statt ' oder ")
 - Attribute in HTML Tags, die übersetzt werden sollen müssen als zusätzliches Attribut _i18n-attribute_ markiert werden
 
-Näheres dazu gibt unter [[Lokalisierung im Angular Projekt#Vorgehen bei der Programmierung|Vorgehen bei der Programmierung]] zu lesen.
+Näheres dazu gibt unter weiter unten bei "Vorgehen bei der Programmierung" zu lesen _(ich habe absolut keine Ahnung, wie Links auf der eigenen Seite funktionieren. Alles, was ich im Internet gefunden habe, funktioniert hier nicht. Wenn das jemand weiss, bitte hier einfügen.)_
 
 ### Konfiguration
 
@@ -30,6 +30,15 @@ node_modules\\.bin\\localize-extract -l de-DE -s 'out-tsc/**/*.js' -f xlf -o src
 xlf-merge src/locale/ex.html.xlf src/locale/ex.code.xlf -o src/locale/messages.de.xlf && rem del src\\locale\\ex.*.xlf
 
 ### Vorgehen bei der Programmierung
-{{Anker|Vorgehen bei der Programmierung}}
-...
 
+Texte im Code, die übersetzt werden sollen sind mit Apostrophen zu umgeben und davor ist _$localize_ anzugeben.
+
+Beispiel: "Kunde" soll übersetzt werden. Bisheriger Code:
+
+let title = 'Kunde';
+
+Lokalisierbarer Text:
+
+let title = $localize \`Kunde\`;
+
+Die Apostrophe sind dabei wichtig. Ohne diese funktioniert es nicht.
