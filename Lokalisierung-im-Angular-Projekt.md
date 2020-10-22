@@ -39,6 +39,8 @@ let title = 'Kunde';
 
 Lokalisierbarer Text:
 
-let title = $localize \`Kunde\`;
+let title = $localize \`:@@customer:Kunde\`;
 
 Die Apostrophe sind dabei wichtig, da _$localize_ eine tag-Function ist, die das, was dahinter kommt als Parameter übernimmt.
+
+Vor den eigentlichen Text muss eine Id geschrieben werden, die innerhalb der Datei eindeutig sein muss. Am Ende muss sie anwendungsweit eindeutig sein.
