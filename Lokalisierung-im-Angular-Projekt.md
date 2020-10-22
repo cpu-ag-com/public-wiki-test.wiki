@@ -1,7 +1,7 @@
 # Lokalisierung von Texten in Angular
 
 ## tl;dr
-- im Code Strings mit _$localize_ markieren
+- im Code Strings mit _$localize \`...\`_ markieren
 - im HTML Tags, deren Inhalt übersetzt werden soll, mit dem Attribut _i18n_ versehen
 - Attribute in HTML Tags, die übersetzt werden sollen, müssen mit zusätzlichem Attribut _i18n-attribute_ markiert werden
 
