@@ -6,7 +6,7 @@
 - Attribute in HTML Tags, die übersetzt werden sollen, müssen mit zusätzlichem Attribut _i18n-attribute_ markiert werden
 
 Näheres dazu gibt unter weiter unten bei "Vorgehen bei der Programmierung" zu lesen 
-[[my internal link|Vorgehen bei der Programmierung]]
+
 _(Anm. des Editors: ich habe absolut keine Ahnung, wie Links auf die eigene Seite funktionieren. Alles, was ich im Internet gefunden habe, funktioniert hier nicht. Wenn das jemand weiss, bitte hier einen Link zu dem Abschnitt "Vorgehen bei der Programmierung" einfügen.)_
 
 ### Konfiguration
