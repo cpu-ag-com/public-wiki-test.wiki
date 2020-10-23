@@ -6,7 +6,7 @@
 - Attribute in HTML Tags, die übersetzt werden sollen, müssen mit zusätzlichem Attribut _i18n-attribute_ markiert werden
 
 Näheres dazu gibt unter weiter unten bei "Vorgehen bei der Programmierung" zu lesen 
-
+[[my internal link|Vorgehen bei der Programmierung]]
 _(Anm. des Editors: ich habe absolut keine Ahnung, wie Links auf die eigene Seite funktionieren. Alles, was ich im Internet gefunden habe, funktioniert hier nicht. Wenn das jemand weiss, bitte hier einen Link zu dem Abschnitt "Vorgehen bei der Programmierung" einfügen.)_
 
 ### Konfiguration
@@ -30,7 +30,7 @@ Die Lokalisierung wird über die _package.json_ ausgeführt. Im dortigen script 
 - Extraktion der markierten Texte aus den JS-Dateien des Kompilats
 - Zusammenführung der beiden Extraktionsdateien in die Datei src/locale/messages.de.xlf
 
-Die Datei src/locale/messages.de.xlf kann dann von Übersetzern bearbeitet werden. Hier ist die Webseite [https://crowdin.com](https://crowdin.com) empfehlenswert. Dort meldet man sich an, lädt die Datei im Projekt hoch und kann dann mit einer Webanwendung die Übersetzung selbst vornehmen oder ebenfalls angemeldeten Benutzern die Möglichkeit geben, die Übersetzung durchzuführen. Dort sind auch professionelle Übersetzer zu Gange, die damit ihr Geld verdienen. Ein Account dort ist für OpenSource Projekte kostenlos, für Firmen kostet er nach einer Testphase etwas.
+Die Datei src/locale/messages.de.xlf kann dann von Übersetzern bearbeitet werden. Hier ist die Webseite [Crowdin.com](https://crowdin.com) empfehlenswert. Dort meldet man sich an, lädt die Datei im Projekt hoch und kann dann mit einer Webanwendung die Übersetzung selbst vornehmen oder ebenfalls angemeldeten Benutzern die Möglichkeit geben, die Übersetzung durchzuführen. Dort sind auch professionelle Übersetzer zu Gange, die damit ihr Geld verdienen. Ein Account dort ist für OpenSource Projekte kostenlos, für Firmen kostet er nach einer Testphase etwas.
 
 ### Vorgehen bei der Programmierung
 
