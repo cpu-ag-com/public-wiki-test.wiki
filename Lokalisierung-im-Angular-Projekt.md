@@ -46,8 +46,6 @@ Lokalisierbarer Text:
 
 ```let title = $localize `Kunde`;```
 
-_(Anm. des Editors: Der Code kann nicht als Code formatiert werden, weil ich es nicht geschafft habe, des Apostroph innerhalb eines Codeabschnitts darzustellen. Die Formatierungmöglichkeiten dieses Wikis scheinen sehr rudimentär zu sein.)_
-
 Die Apostrophe sind dabei wichtig, da _$localize_ eine tag-Function ist, die das, was dahinter kommt als Parameter übernimmt.
 
 #### Texte in HTML
@@ -62,7 +60,7 @@ Dabei ist zu beachten, dass innerhalb des Tags keine Unter-Tags vorhanden sein d
 
 Wenn in einem Tag Attribute vorkommen, die übersetzt werden müssen, werden diese ebenfalls mit einem Attribut für dieses Attribut versehen.
 
-`<input label="Name des Kunden" i18n-label>`
+```<input label="Name des Kunden" i18n-label>```
 
 Im Beispiel wird das Attribut _label_ durch _i18n-label_ als Attribut festgelegt, das übersetzt werden muss.
 
@@ -72,7 +70,7 @@ Bei den meisten Texten ist die Definition einer Id nicht erforderlich. Die Extra
 
 Die Definition der Id im Sourcecode erfolgt zwischen zwei Doppelpunkten vor dem eigentlichen Text. Nach dem ersten Doppelpunkt kommen zwei Atkins, danach die Id und danach wieder ein Doppelpunkt. Für die Id "customer" sieht das dann so aus:
 
-let title = $localize \`:@@customer:Kunde\`;
+```let title = $localize `:@@customer:Kunde`;```
 
 In HTML wird die Id einfach als Inhalt des Attributs angegeben. Auch hier werden zwei Atkins vorne angegeben. Die Doppelpunkte entfallen
 
