@@ -44,7 +44,7 @@ Beispiel: "Kunde" soll übersetzt werden. Bisheriger Code:
 
 Lokalisierbarer Text:
 
-let title = $localize \`Kunde\`;
+```let title = $localize `Kunde`;```
 
 _(Anm. des Editors: Der Code kann nicht als Code formatiert werden, weil ich es nicht geschafft habe, des Apostroph innerhalb eines Codeabschnitts darzustellen. Die Formatierungmöglichkeiten dieses Wikis scheinen sehr rudimentär zu sein.)_
 
