@@ -9,7 +9,7 @@ Näheres dazu gibt unter weiter unten bei ["Vorgehen bei der Programmierung"](#v
 
 _(Anm. des Editors: ich habe absolut keine Ahnung, wie Links auf die eigene Seite funktionieren. Alles, was ich im Internet gefunden habe, funktioniert hier nicht. Wenn das jemand weiss, bitte hier einen Link zu dem Abschnitt "Vorgehen bei der Programmierung" einfügen.)_
 
-_(Lösung: Mouse-hover über der Überschrift (im Read-Mode), daraufhin erscheint links neben der Überschrift ein Ketten-Zeichen. Darauf mit der Maus und "Link kopieren". An der benötigten Stelle einen Link setzen mit in eckigen Klammern den Label des Links gefolgt von dem Hash-Teil des Links in den runden Klammern; s. den Link oben)_
+_(Lösung: Mouse-hover über der Überschrift (im Read-Mode), daraufhin erscheint links neben der Überschrift ein Ketten-Zeichen. Darauf mit der Maus und "Adresse des Links kopieren". An der benötigten Stelle einen Link setzen mit in eckigen Klammern den Label des Links gefolgt von dem Hash-Teil des Links in den runden Klammern; s. den Link oben)_
 
 ### Konfiguration
 
