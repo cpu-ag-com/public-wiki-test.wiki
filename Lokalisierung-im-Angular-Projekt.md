@@ -86,4 +86,12 @@ Zur Erstellung dieser Datei werden die zu übersetzenden Texte sowie deren Über
 
 Man erhält dann für jede Sprache eine XLF-Datei, welche die Übersetzungen beinhaltet. Diese Dateien werden dann durch ein von uns entwickeltes Tool names dev-localizer in die Datei ```messages.ts``` übersetzt.
 
+#### Schrittweise Vorgehensweise
+
+# Markierung der Texte im Code und in HTML
+# Aufruf von ```i18n-extract``` in package.json
+# Übersetzung der Datei ```./src/locale/messages.de-DE.xlf```
+# Aufruf von ```i18n-createTS``` in package.json
+# Danach ist der Quellcode der Anwendung vollständig
+
 #### Übersetzung der Texte
