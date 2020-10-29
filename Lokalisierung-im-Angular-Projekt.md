@@ -7,9 +7,7 @@
 
 Näheres dazu gibt unter weiter unten bei ["Vorgehen bei der Programmierung"](#vorgehen-bei-der-programmierung) zu lesen 
 
-_(Anm. des Editors: ich habe absolut keine Ahnung, wie Links auf die eigene Seite funktionieren. Alles, was ich im Internet gefunden habe, funktioniert hier nicht. Wenn das jemand weiss, bitte hier einen Link zu dem Abschnitt "Vorgehen bei der Programmierung" einfügen.)_
-
-_(Lösung: Mouse-hover über der Überschrift (im Read-Mode), daraufhin erscheint links neben der Überschrift ein Ketten-Zeichen. Darauf mit der Maus und "Adresse des Links kopieren". An der benötigten Stelle einen Link setzen mit in eckigen Klammern den Label des Links gefolgt von dem Hash-Teil des Links in den runden Klammern; s. den Link oben)_
+_(Lösung für lokale Links: Mouse-hover über der Überschrift (im Read-Mode), daraufhin erscheint links neben der Überschrift ein Ketten-Zeichen. Darauf mit der Maus und "Adresse des Links kopieren". An der benötigten Stelle einen Link setzen mit in eckigen Klammern den Label des Links gefolgt von dem Hash-Teil des Links in den runden Klammern; s. den Link oben)_
 
 ### Konfiguration
 
@@ -78,3 +76,10 @@ In HTML wird die Id einfach als Inhalt des Attributs angegeben. Auch hier werden
 
 `<div title="Unser Kunde" i18n="@@customer" i18n-title="@@customertitle">Kunde</div>`
 
+### Anwendung der Lokalisierungs-Tools
+
+#### Vorgehen der Lokalisierung
+
+Die Lokalisierung innerhalb der Anwendung wird zur Laufzeit durch Auswertung der oben beschriebenen Markierungen im Code und in den Templates durch das Framework ausgeführt. Hierzu wird eine Datei verwendet, in der sich die Originaltexte mit ihrer Id und deren jeweilige Übersetzung befinden. Beim Start der Anwendung wird die benötigte Sprache aus dieser Datei geladen und während der Laufzeit vom Framework in die entsprechenden Elemente übertragen.
+
+Zur Erstellung dieser Datei werden die zu übersetzenden Texte sowie deren Übersetzungen benötigt. Diese werden über das Tool ```xi18n``` von Angular erzeugt. 
