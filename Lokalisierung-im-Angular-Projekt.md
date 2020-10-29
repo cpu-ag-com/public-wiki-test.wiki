@@ -80,6 +80,10 @@ In HTML wird die Id einfach als Inhalt des Attributs angegeben. Auch hier werden
 
 #### Vorgehen der Lokalisierung
 
-Die Lokalisierung innerhalb der Anwendung wird zur Laufzeit durch Auswertung der oben beschriebenen Markierungen im Code und in den Templates durch das Framework ausgeführt. Hierzu wird eine Datei verwendet, in der sich die Originaltexte mit ihrer Id und deren jeweilige Übersetzung befinden. Beim Start der Anwendung wird die benötigte Sprache aus dieser Datei geladen und während der Laufzeit vom Framework in die entsprechenden Elemente übertragen.
+Die Lokalisierung innerhalb der Anwendung wird zur Laufzeit durch Auswertung der oben beschriebenen Markierungen im Code und in den Templates durch das Framework ausgeführt. Hierzu wird eine Datei namens ```messages.ts``` verwendet, in der sich die Originaltexte mit ihrer Id und deren jeweilige Übersetzung befinden. Beim Start der Anwendung wird die benötigte Sprache aus dieser Datei geladen und während der Laufzeit vom Framework in die entsprechenden Elemente übertragen.
 
-Zur Erstellung dieser Datei werden die zu übersetzenden Texte sowie deren Übersetzungen benötigt. Diese werden über das Tool ```xi18n``` von Angular erzeugt. 
+Zur Erstellung dieser Datei werden die zu übersetzenden Texte sowie deren Übersetzungen benötigt. Dazu müssen die Texte aus dem Sourcecode extrahiert werden, was über das Tool ```xi18n``` von Angular erfolgt. Dieses erstellt eine XLF Datei, welche die Texte in XLIFF (XML Localization Interchange File Format) enthält. Diese Datei kann nun einem Übersetzer gegeben werden, damit er die Übersetzungen vornimmt (näheres unter ["Übersetzung der Texte"](#uebersetzung-der-texte)).
+
+Man erhält dann für jede Sprache eine XLF-Datei, welche die Übersetzungen beinhaltet. Diese Dateien werden dann durch ein von uns entwickeltes Tool names dev-localizer in die Datei ```messages.ts``` übersetzt.
+
+#### Übersetzung der Texte
