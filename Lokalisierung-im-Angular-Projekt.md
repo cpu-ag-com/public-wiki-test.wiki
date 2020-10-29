@@ -96,7 +96,7 @@ Man erhält dann für jede Sprache eine XLF-Datei, welche die Übersetzungen bei
 
 #### Übersetzung der Texte
 
-Man kann die erzeugte XLF-Datei durchaus jemandem geben und ihm sagen "Schreib zu allem, was Du in einem source-Tag siehst eine Übersetzung in ein target-Tag" und dann das Ergebnis wie oben beschrieben verwenden.
+Man kann die erzeugte XLF-Datei durchaus jemandem geben und ihm sagen "Schreib zu allem, was Du in einem source-Tag siehst eine Übersetzung in ein target-Tag und benenne die neue Datei dann nach dem Schema messages.{locale}.xlf" und dann das Ergebnis wie oben beschrieben verwenden.
 
 Aber es gibt bessere Möglichkeiten. Eine dieser Möglichkeiten war das [Google Translator Toolkit](https://en.wikipedia.org/wiki/Google_Translator_Toolkit), was aber Ende 2019 eingestellt wurde. Eine andere Möglichkeit ist [Crowdin.com](https://crowdin.com). Das ist eine Webseite, auf der man Projekte anlegen und verwalten kann, die der Übersetzung bedürfen. Man benötigt dort einen Account, der zunächst kostenlos ist und das für OpenSource Projekte auch bleibt. Für professionelle Projekte wird eine monatliche Gebühr fällig.
 
