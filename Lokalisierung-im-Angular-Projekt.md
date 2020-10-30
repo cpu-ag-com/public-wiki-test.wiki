@@ -25,10 +25,10 @@ Für die Übersetzung von Texten in Angular werden zwei Bibliotheken benötigt. 
 
 Die Lokalisierung wird über die _package.json_ ausgeführt. Im dortigen script "localize" werden folgende Schritte durchgeführt:
 
-- Extraktion der markierten Texte aus den HTML-Templates
-- Kompilierung der Anwendung
-- Extraktion der markierten Texte aus den JS-Dateien des Kompilats
-- Zusammenführung der beiden Extraktionsdateien in die Datei src/locale/messages.de.xlf
+- Extraktion der markierten Texte aus den HTML-Templates und den Code-Dateien
+- Erstellung der Datei src/locale/messages.de.xlf
+- Übersetzung dieser Datei
+- Erstellung der Datei src/locale/messages.ts
 
 Die Datei src/locale/messages.de.xlf kann dann von Übersetzern bearbeitet werden. Hier ist die Webseite [Crowdin.com](https://crowdin.com) empfehlenswert. Dort meldet man sich an, lädt die Datei im Projekt hoch und kann dann mit einer Webanwendung die Übersetzung selbst vornehmen oder ebenfalls angemeldeten Benutzern die Möglichkeit geben, die Übersetzung durchzuführen. Dort sind auch professionelle Übersetzer zu Gange, die damit ihr Geld verdienen. Ein Account dort ist für OpenSource Projekte kostenlos, für Firmen kostet er nach einer Testphase etwas.
 
