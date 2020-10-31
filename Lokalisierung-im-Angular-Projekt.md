@@ -93,7 +93,7 @@ Man erhält dann für jede Sprache eine XLF-Datei, welche die Übersetzungen bei
 1. Aufruf von ```i18n-extract``` in package.json. Das erzeugt die Datei **./src/locale/messages.de-DE.xlf** mit allen zu übersetzenden Texten
 1. Übersetzung der Datei **messages.de-DE.xlf**
 1. Aufruf von ```i18n-createJson``` in package.json
-1. Dadurch wurde die Datei **.src/locale/messages.json** erstellt und der Quellcode der Anwendung ist vollständig
+1. Dadurch wurde die Datei **./src/locale/messages.json** erstellt und der Quellcode der Anwendung ist vollständig
 
 #### Übersetzung der Texte
 
@@ -107,6 +107,8 @@ Aber es gibt bessere Möglichkeiten. Eine dieser Möglichkeiten war das [Google 
 
 Auf der Webseite legt man sich zunächst ein Projekt an und legt dort die Quellsprache und die Zielsprachen fest. Dann lädt man die Dateien hoch, die übersetzt werden müssen. Bei uns wäre das die ```messages.de-DE-xlf```. Diese Dateien stehen dann in den entsprechenden Zielsprachen zur Übersetzung zur Verfügung. 
 
-Der Übersetzer meldet sich dann in dem Projekt an und ruft die Datei unter der Sprache auf, in die er übersetzen möchte. Es wird ihm dann eine Liste der zu übersetzenden Texte angezeigt, deren Übersetzung er dann dort direkt eingeben kann. Die Änderungen werden jeweils sofort gespeichert und stehen dann auch unmittelbar zum Download zur Verfügung. 
+Der Übersetzer meldet sich dann in dem Projekt auf Crowdin an und ruft die Datei unter der Sprache auf, in die er übersetzen möchte. Es wird ihm dann eine Liste der zu übersetzenden Texte angezeigt, deren Übersetzung er dann dort direkt eingeben kann. Die Änderungen werden jeweils sofort gespeichert und stehen dann auch unmittelbar zum Download zur Verfügung. 
 
 Der Download wird vom Projektmanager ausgeführt. Das kann auch über die API von Crowdin automatisiert im Buildprozess integriert werden. Die Übersetzungen werden für den Download in eine Zip-Datei gepackt. Diese beinhaltet eine Verzeichnisstruktur, in der für jede Sprache die entsprechenden Dateien vorhanden sind.
+
+Diese Dateien werden dann wie oben beschrieben unter **./src/locale** gespeichert und dann in den Sourcecode integriert.
