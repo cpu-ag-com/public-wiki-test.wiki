@@ -101,7 +101,7 @@ Man kann die erzeugte XLF-Datei durchaus jemandem geben und ihm sagen
 
 "_Hier hast Du eine Datei im XML-Format. Schreib zu allem, was Du in einem source-Tag siehst eine Übersetzung in ein target-Tag und benenne die neue Datei dann nach dem Schema messages.{locale}.xlf._" 
 
-Anschliessend wir dann das Ergebnis wie oben beschrieben verwenden.
+Anschliessend wird dann das Ergebnis wie oben beschrieben verwenden.
 
 Aber es gibt bessere Möglichkeiten. Eine dieser Möglichkeiten war das [Google Translator Toolkit](https://en.wikipedia.org/wiki/Google\_Translator\_Toolkit), was aber Ende 2019 eingestellt wurde. Eine andere Möglichkeit ist [Crowdin.com](https://crowdin.com). Das ist eine Webseite, auf der man Projekte anlegen und verwalten kann, die der Übersetzung bedürfen. Man benötigt dort einen Account, der zunächst kostenlos ist und das für OpenSource Projekte auch bleibt. Für professionelle Projekte wird eine monatliche Gebühr fällig.
 
